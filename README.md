@@ -1,4 +1,4 @@
-# Hi, I'm Dhivya Sri 👋
+# Hi, I'm Dhivya Sri 
 
 🎓 BSc Computer Science with Data Analytics Student
 
@@ -22,9 +22,9 @@
 - GitHub
 
 ## Projects
-- Calculator
 - Personal Portfolio Website
 - To-Do List Application
 
 ## Contact
-- LinkedIn: Add your LinkedIn profile
+- LinkedIn: www.linkedin.com/in/dhivya0937
+  
